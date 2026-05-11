@@ -1,0 +1,25 @@
+﻿@model Product
+
+<div class="container">
+
+    <img src="~/assets/img/@Model.ImageUrl" width="300" />
+
+    <h1>@Model.Name</h1>
+
+    <p>@Model.Description</p>
+
+    <h3>@Model.Price ₼</h3>
+
+    <hr />
+
+    <h4>Reviews</h4>
+
+    @if (Model.Reviews != null)
+    {
+        foreach (var item in Model.Reviews)
+        {
+            <p>• @item.Comment</p>
+        }
+    }
+
+</div>

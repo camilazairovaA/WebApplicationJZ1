@@ -1,0 +1,29 @@
+﻿@model Product
+
+<form method="post" enctype="multipart/form-data">
+
+    <input asp-for="Name" placeholder="Name" />
+
+    <br />
+
+    <input asp-for="Price" placeholder="Price" />
+
+    <br />
+
+    <input asp-for="Description" placeholder="Description" />
+
+    <br />
+
+    <input asp-for="SKU" placeholder="SKU" />
+
+    <br />
+
+    <input asp-for="ImageFile" />
+
+    <br />
+
+    <button type="submit">
+        Create
+    </button>
+
+</form>
